@@ -1,0 +1,23 @@
+{
+  "name": "island-browser",
+  "version": "1.0.0",
+  "description": "A premium desktop browser with the Island tab management system",
+  "main": "./out/main/index.js",
+  "author": "Island Browser",
+  "license": "MIT",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "start": "electron-vite preview",
+    "test": "node --test tests/*.test.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "electron": "^45.8.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "electron-vite": "^4.0.0",
+    "typescript": "^5.6.0"
+  }
+}
